@@ -25,5 +25,6 @@ Create page brings the user to where he can add a new product. They will be aske
 ![Add](https://user-images.githubusercontent.com/37144801/69920596-cbc14880-1481-11ea-8c69-41dde71e7d6b.png)
 
 4.Edit Page
-Edit page basically the same as a create page but here the inputs are stored so that the user can edit the page only and not create a new product all together. A alert pops up when the edit button is pressed.
+
+Edit page basically works the same as a create page but here the inputs are stored so that the user can edit the page only and not create a new product all together. A alert pops up when the edit button is pressed.
 ![Edit](https://user-images.githubusercontent.com/37144801/69920602-d7ad0a80-1481-11ea-8f96-30795b31abe6.png)
